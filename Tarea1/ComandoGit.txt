@@ -1,0 +1,24 @@
+Estos son los comandos apra subir o clonar las partes del repositorio
+
+SUBIR:
+
+----   git add .
+
+---    git commit -m "Comentario"
+
+---    git push
+
+
+ClONAR:
+
+Primera vez para clonar el repositorio (el enlace sin comillas )
+
+----   git clone enlace
+
+
+Segunda o mas veces 
+
+
+---   git pull origin main
+
+LO AGRADEZCO PERO YA SABIA BRO, MUCHAS GRACIAS BRO
